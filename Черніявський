@@ -1,0 +1,52 @@
+
+import turtle
+
+t = turtle.Turtle()
+t.speed(5)
+t.pensize(3)
+
+# Первое кольцо — синее
+t.color("blue")
+t.penup()
+t.goto(-110, -25)
+t.pendown()
+t.circle(45)
+
+# Второе кольцо — чёрное
+t.color("black")
+t.penup()
+t.goto(0, -25)
+t.pendown()
+t.circle(45)
+
+# Третье кольцо — красное
+t.color("red")
+t.penup()
+t.goto(110, -25)
+t.pendown()
+t.circle(45)
+
+# Четвёртое кольцо — жёлтое
+t.color("yellow")
+t.penup()
+t.goto(-55, -75)
+t.pendown()
+t.circle(45)
+
+# Пятое кольцо — зелёное
+t.color("green")
+t.penup()
+t.goto(55, -75)
+t.pendown()
+t.circle(45)
+
+# Имя и фамилия
+t.penup()
+t.goto(0, 80)
+t.color("red")
+t.write("ТВОЯ ФАМИЛИЯ И ИМЯ", align="center",
+        font=("Arial", 14, "normal"))
+
+t.hideturtle()
+turtle.done()
+
